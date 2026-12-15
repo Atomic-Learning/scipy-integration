@@ -1,22 +1,21 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "SciPy: Integration",
+    "slug": "scipy-integration",
+    "description": "Describes how the scipy.integrate module contains functions designed to perform different types of integration, and to solve ODEs.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "python",
+        "scipy",
+        "calculus"
     ],
-    "duration": 0,
+    "duration": 1,
     "prerequisites": [
-        "",
-        ""
+        "scipy-introduction"
     ],
     "related": [
-        "",
-        ""
+        "maths-integration",
+        "maths-ordinary-differential-equations"
     ]
 }
