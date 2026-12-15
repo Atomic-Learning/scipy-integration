@@ -1,1 +1,1 @@
-The [scipy.integrate](https://docs.scipy.org/doc/scipy/reference/integrate.html) module contains functions designed to perform different types of integration, and to solve ordinary differential equations (ODEs).
+The [scipy.integrate](https://docs.scipy.org/doc/scipy/reference/integrate.html) module contains functions designed to numerically compute definite integrals of various types, and to solve ordinary differential equations (ODEs).
