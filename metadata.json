@@ -16,6 +16,7 @@
     ],
     "related": [
         "maths-definite-integrals",
-        "maths-ordinary-differential-equations"
+        "maths-ordinary-differential-equations",
+        "scipy-integrate-quad"
     ]
 }
